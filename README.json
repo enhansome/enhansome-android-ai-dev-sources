@@ -15,11 +15,11 @@
             "id": 1148788086,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:23:43Z",
-            "open_issues": 262,
+            "last_commit": "2026-11-30T13:48:55Z",
+            "open_issues": 260,
             "owner": "mattpocock",
             "repo": "skills",
-            "stars": 335269,
+            "stars": 336232,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -36,11 +36,11 @@
             "id": 1232493406,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T04:37:25Z",
-            "open_issues": 76,
+            "last_commit": "2026-11-30T11:10:18Z",
+            "open_issues": 71,
             "owner": "PrimeIntellect-ai",
             "repo": "prime-agent",
-            "stars": 22957,
+            "stars": 22962,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -61,7 +61,7 @@
             "open_issues": 182,
             "owner": "agentsmd",
             "repo": "agents.md",
-            "stars": 25757,
+            "stars": 25776,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -82,7 +82,7 @@
             "open_issues": 29,
             "owner": "DannyMac180",
             "repo": "sol-advisor",
-            "stars": 2597,
+            "stars": 2596,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -105,11 +105,11 @@
             "id": 227091502,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T23:17:49Z",
-            "open_issues": 441,
+            "last_commit": "2026-11-30T17:01:51Z",
+            "open_issues": 448,
             "owner": "google",
             "repo": "perfetto",
-            "stars": 6857,
+            "stars": 6861,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -126,11 +126,11 @@
             "id": 256589781,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T09:23:14Z",
+            "last_commit": "2026-11-30T17:00:32Z",
             "open_issues": 64,
             "owner": "androidx",
             "repo": "androidx",
-            "stars": 6154,
+            "stars": 6153,
             "topics": [
               "android",
               "jetpack",
@@ -242,7 +242,7 @@
             "id": 1206583125,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T00:32:29Z",
+            "last_commit": "2026-11-30T15:41:03Z",
             "open_issues": 1,
             "owner": "Gracker",
             "repo": "awesome-ai-field-notes",
@@ -263,11 +263,11 @@
             "id": 1129940957,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T05:21:52Z",
-            "open_issues": 350,
+            "last_commit": "2026-11-29T20:47:51Z",
+            "open_issues": 357,
             "owner": "headroomlabs-ai",
             "repo": "headroom",
-            "stars": 81120,
+            "stars": 81197,
             "topics": [
               "agent",
               "ai",
@@ -305,11 +305,11 @@
             "id": 764287615,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T00:41:16Z",
-            "open_issues": 67,
+            "last_commit": "2026-11-30T09:39:38Z",
+            "open_issues": 73,
             "owner": "supermemoryai",
             "repo": "supermemory",
-            "stars": 31891,
+            "stars": 31910,
             "topics": [
               "agent-memory",
               "ai-memory",
@@ -343,7 +343,7 @@
             "open_issues": 8,
             "owner": "revfactory",
             "repo": "harness",
-            "stars": 9414,
+            "stars": 9416,
             "topics": [
               "claude-code",
               "claude-code-plugin",
@@ -365,11 +365,11 @@
             "id": 1024554267,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:54:00Z",
-            "open_issues": 54528,
+            "last_commit": "2026-11-30T17:08:52Z",
+            "open_issues": 54651,
             "owner": "NousResearch",
             "repo": "hermes-agent",
-            "stars": 266924,
+            "stars": 267210,
             "topics": [
               "ai",
               "ai-agent",
@@ -400,11 +400,11 @@
             "id": 876286167,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-18T12:36:53Z",
-            "open_issues": 135,
+            "last_commit": "2026-11-29T23:08:49Z",
+            "open_issues": 137,
             "owner": "lfnovo",
             "repo": "open-notebook",
-            "stars": 42326,
+            "stars": 42354,
             "topics": [
               "assistant",
               "learning",
@@ -428,11 +428,11 @@
             "id": 1073224021,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T10:32:26Z",
+            "last_commit": "2026-11-30T15:33:20Z",
             "open_issues": 86,
             "owner": "EveryInc",
             "repo": "compound-engineering-plugin",
-            "stars": 26266,
+            "stars": 26277,
             "topics": [
               "compound",
               "engineering"
@@ -458,11 +458,11 @@
             "id": 1148788086,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:23:43Z",
-            "open_issues": 262,
+            "last_commit": "2026-11-30T13:48:55Z",
+            "open_issues": 260,
             "owner": "mattpocock",
             "repo": "skills",
-            "stars": 335269,
+            "stars": 336232,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -479,11 +479,11 @@
             "id": 1232493406,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T04:37:25Z",
-            "open_issues": 76,
+            "last_commit": "2026-11-30T11:10:18Z",
+            "open_issues": 71,
             "owner": "PrimeIntellect-ai",
             "repo": "prime-agent",
-            "stars": 22957,
+            "stars": 22962,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -504,7 +504,7 @@
             "open_issues": 182,
             "owner": "agentsmd",
             "repo": "agents.md",
-            "stars": 25757,
+            "stars": 25776,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -525,7 +525,7 @@
             "open_issues": 29,
             "owner": "DannyMac180",
             "repo": "sol-advisor",
-            "stars": 2597,
+            "stars": 2596,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -543,10 +543,10 @@
             "language": "Kotlin",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T10:07:45Z",
-            "open_issues": 136,
+            "open_issues": 138,
             "owner": "square",
             "repo": "leakcanary",
-            "stars": 30012,
+            "stars": 30015,
             "topics": [
               "android",
               "java",
@@ -759,7 +759,7 @@
             "open_issues": 84,
             "owner": "smart-test-ti",
             "repo": "SoloX",
-            "stars": 1271,
+            "stars": 1270,
             "topics": [
               "android-performance",
               "battery",
@@ -837,7 +837,7 @@
             "open_issues": 19,
             "owner": "openatx",
             "repo": "adbutils",
-            "stars": 1083,
+            "stars": 1084,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -899,7 +899,7 @@
             "id": 1385064931,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-28T19:58:17Z",
+            "last_commit": "2026-11-30T08:13:14Z",
             "open_issues": 4,
             "owner": "ateymoori",
             "repo": "oh-my-android",
@@ -934,7 +934,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:25:08.934Z",
+    "last_updated": "2026-11-30T17:10:33.608Z",
     "original_repository_info": {
       "archived": false,
       "description": "这个项目记录了个人订阅的一些科技人的Blog地址,欢迎大家推荐,一起来完善! 欢迎自荐......",
@@ -943,7 +943,7 @@
       "language": "Python",
       "license": null,
       "last_commit": "2026-11-09T00:36:09Z",
-      "open_issues": 17,
+      "open_issues": 18,
       "owner": "Gracker",
       "repo": "awesome-android-ai-dev-sources",
       "stars": 1930,
