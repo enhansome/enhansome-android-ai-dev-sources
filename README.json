@@ -1,98 +1,369 @@
 {
   "items": [
     {
-      "description": "每日自动发现，LLM 评估后收录 · 更新于 2026-08-06",
+      "description": "按收录日期排列 · 目录更新于 2026-12-02",
       "items": [
         {
           "node_type": "item",
-          "title": "mattpocock/skills 🐙",
-          "description": "📬 🛠 开发工具 Matt Pocock 日常工程 agent skills 仓库（含 grill-me/grilling 需求对齐 primitive）；小而可组合、跨模型，是 skill 工程与苏格拉底式需求压力测试的稳定源。",
+          "title": "x-crawl 🐙",
+          "description": "🌐 🛠 开发工具 Node.js 网页数据处理库，项目文档展示如何结合 Ollama 或 OpenAI，从网页内容提取所需字段。",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Skills for Real Engineers. Straight from my .agents directory.",
-            "homepage": "https://aihero.dev/skills",
-            "id": 1148788086,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-11-30T22:42:24Z",
-            "open_issues": 260,
-            "owner": "mattpocock",
-            "repo": "skills",
-            "stars": 337157,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T17:30:23.898Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Prime Agent 🐙",
-          "description": "🛠 开发工具 开源 self-improving RLM coding agent（MIT）：IPython 程序化工具面、Continual Harness CRUD、/refine 可回滚自改、A2A 核家族；README 明确非安全沙箱，适合对照 Hermes skill 门禁。",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
-            "homepage": null,
-            "id": 1232493406,
-            "language": "Rust",
-            "license": "NOASSERTION",
-            "last_commit": "2026-12-01T23:31:33Z",
-            "open_issues": 93,
-            "owner": "PrimeIntellect-ai",
-            "repo": "prime-agent",
-            "stars": 22979,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T17:30:23.898Z"
-        },
-        {
-          "node_type": "item",
-          "title": "AGENTS.md 🌐",
-          "description": "🐙 🛠 开发工具 面向 coding agent 的开放指令格式与规范主页；约定仓库级 AGENTS.md 的职责边界、跨工具兼容（Codex/Jules/Aider/goose 等），是 agent harness 工程的稳定参考源。",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "AGENTS.md — a simple, open format for guiding coding agents",
-            "homepage": "https://agents.md",
-            "id": 1040906383,
+            "description": "Flexible Node.js crawler library",
+            "homepage": "https://coder-hxl.github.io/x-crawl/",
+            "id": 591928801,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-09-10T18:46:16Z",
-            "open_issues": 183,
-            "owner": "agentsmd",
-            "repo": "agents.md",
-            "stars": 25799,
-            "topics": []
+            "last_commit": "2026-12-01T01:30:20Z",
+            "open_issues": 17,
+            "owner": "coder-hxl",
+            "repo": "x-crawl",
+            "stars": 1886,
+            "topics": [
+              "ai",
+              "ai-crawl",
+              "chromium",
+              "crawl",
+              "crawler",
+              "fingerprint",
+              "flexible",
+              "javascript",
+              "multifunction",
+              "nodejs",
+              "puppeteer",
+              "spider",
+              "typescript"
+            ]
           },
-          "first_seen": "2026-08-28T17:30:23.898Z"
+          "first_seen": "2026-12-03T05:20:00.147Z"
         },
         {
           "node_type": "item",
-          "title": "DannyMac180/sol-advisor 🐙",
-          "description": "📬 🛠 开发工具 Codex-native 多 Agent 编码编排插件，把架构、实现和干净上下文复查拆成明确职责，README 对安装、路由证据和验收边界写得具体。",
+          "title": "Android Skills 🌐",
+          "description": "🐙 🤖 Android 官方资源 Android 官方的编码助手技能目录，按开发任务提供指引，可查阅技能源码及使用方式。",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.",
+            "description": null,
             "homepage": null,
-            "id": 1319336961,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-08-16T13:24:31Z",
-            "open_issues": 29,
-            "owner": "DannyMac180",
-            "repo": "sol-advisor",
-            "stars": 2597,
+            "id": 1183263320,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-23T13:39:36Z",
+            "open_issues": 27,
+            "owner": "android",
+            "repo": "skills",
+            "stars": 10845,
+            "topics": [
+              "skills"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ML Kit GenAI APIs 🌐",
+          "description": "🐙 🤖 Android 官方资源 Android 设备端生成式 AI 接口文档，包含支持设备、模型可用性及摘要、改写、图像描述等示例。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A collection of sample apps to demonstrate how to use Google's ML Kit APIs on Android and iOS",
+            "homepage": null,
+            "id": 267702531,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-10-26T18:25:50Z",
+            "open_issues": 234,
+            "owner": "googlesamples",
+            "repo": "mlkit",
+            "stars": 4311,
+            "topics": [
+              "barcode",
+              "barcode-scanner",
+              "face-detection",
+              "google",
+              "image-labeling",
+              "language-identification",
+              "ml-kit",
+              "mlkit",
+              "mlkit-android",
+              "mlkit-genai",
+              "mlkit-genai-image-description",
+              "mlkit-genai-proofreading",
+              "mlkit-genai-rewriting",
+              "mlkit-genai-summarization",
+              "object-detection",
+              "smart-reply",
+              "text-recognition",
+              "translation"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "LiteRT 🌐",
+          "description": "🐙 🧠 AI & LLM Google 的端侧推理运行时，提供模型转换、硬件加速及 Android 集成文档和源码。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization",
+            "homepage": "https://ai.google.dev/edge/litert/next/overview",
+            "id": 851997597,
+            "language": "C++",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-03T05:16:03Z",
+            "open_issues": 3368,
+            "owner": "google-ai-edge",
+            "repo": "LiteRT",
+            "stars": 3642,
             "topics": []
           },
-          "first_seen": "2026-08-28T17:30:23.898Z"
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Google AI Edge Gallery 🐙",
+          "description": "🤖 Android 官方资源 可在手机上运行模型的开源示例应用，展示设备端聊天、多模态任务和模型管理。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+            "homepage": null,
+            "id": 958136139,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-03T00:09:02Z",
+            "open_issues": 497,
+            "owner": "google-ai-edge",
+            "repo": "gallery",
+            "stars": 25560,
+            "topics": []
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ExecuTorch 🐙",
+          "description": "🌐 🧠 AI & LLM PyTorch 端侧推理框架，Android 文档说明如何集成 AAR、加载模型并从 Java 或 Kotlin 执行推理。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "On-device AI across mobile, embedded and edge for PyTorch",
+            "homepage": "https://executorch.ai",
+            "id": 463628495,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-03T05:18:32Z",
+            "open_issues": 1484,
+            "owner": "pytorch",
+            "repo": "executorch",
+            "stars": 5209,
+            "topics": [
+              "deep-learning",
+              "embedded",
+              "gpu",
+              "machine-learning",
+              "mobile",
+              "neural-network",
+              "tensor"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Android Performance Samples 🐙",
+          "description": "🤖 Android 官方资源 Google 的 Android 性能示例，包含 Macrobenchmark、Baseline Profiles 和可运行的测试项目。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Samples to show APIs and best practices in Performance on Android",
+            "homepage": "https://d.android.com/topic/performance/overview",
+            "id": 31396355,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-01T01:32:47Z",
+            "open_issues": 27,
+            "owner": "android",
+            "repo": "performance-samples",
+            "stars": 1452,
+            "topics": [
+              "android",
+              "performance",
+              "sample",
+              "samples"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "SmartPerfetto 🐙",
+          "description": "🛠 开发工具 面向 Perfetto trace 的 AI 辅助分析工具，通过网页或 CLI 查询轨迹、对比记录并生成有证据可查的报告。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "AI-assisted Perfetto analysis with Web UI, CLI, evidence workflows, reports, and portable runtimes.",
+            "homepage": null,
+            "id": 1126546847,
+            "language": "TypeScript",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-03T04:00:32Z",
+            "open_issues": 12,
+            "owner": "Gracker",
+            "repo": "SmartPerfetto",
+            "stars": 789,
+            "topics": [
+              "android-performance",
+              "perfetto",
+              "trace-analysis"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Perfetto Skills 🐙",
+          "description": "🛠 开发工具 供编码助手读取的 Perfetto 分析技能，包含针对 Android、Linux 和 Chromium trace 的查询和分析指引。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Portable Agent Skill for evidence-based Android, Linux, and Chromium Perfetto analysis.",
+            "homepage": null,
+            "id": 1297479393,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-19T03:07:26Z",
+            "open_issues": 0,
+            "owner": "Gracker",
+            "repo": "Perfetto-Skills",
+            "stars": 43,
+            "topics": [
+              "agent-skills",
+              "android-performance",
+              "perfetto"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
         }
       ],
       "title": "🔥 最近收录"
     },
     {
-      "description": "官方Blog、工具、YouTube、GitHub源码库 · 18 个源",
+      "description": "Android 及相关平台的官方文档、源码、示例和技术频道 · 23 个源",
       "items": [
+        {
+          "node_type": "item",
+          "title": "Android Skills 🌐",
+          "description": "🐙 Android 官方的编码助手技能目录，按开发任务提供指引，可查阅技能源码及使用方式。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1183263320,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-23T13:39:36Z",
+            "open_issues": 27,
+            "owner": "android",
+            "repo": "skills",
+            "stars": 10845,
+            "topics": [
+              "skills"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ML Kit GenAI APIs 🌐",
+          "description": "🐙 Android 设备端生成式 AI 接口文档，包含支持设备、模型可用性及摘要、改写、图像描述等示例。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A collection of sample apps to demonstrate how to use Google's ML Kit APIs on Android and iOS",
+            "homepage": null,
+            "id": 267702531,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-10-26T18:25:50Z",
+            "open_issues": 234,
+            "owner": "googlesamples",
+            "repo": "mlkit",
+            "stars": 4311,
+            "topics": [
+              "barcode",
+              "barcode-scanner",
+              "face-detection",
+              "google",
+              "image-labeling",
+              "language-identification",
+              "ml-kit",
+              "mlkit",
+              "mlkit-android",
+              "mlkit-genai",
+              "mlkit-genai-image-description",
+              "mlkit-genai-proofreading",
+              "mlkit-genai-rewriting",
+              "mlkit-genai-summarization",
+              "object-detection",
+              "smart-reply",
+              "text-recognition",
+              "translation"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Google AI Edge Gallery 🐙",
+          "description": "可在手机上运行模型的开源示例应用，展示设备端聊天、多模态任务和模型管理。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+            "homepage": null,
+            "id": 958136139,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-03T00:09:02Z",
+            "open_issues": 497,
+            "owner": "google-ai-edge",
+            "repo": "gallery",
+            "stars": 25560,
+            "topics": []
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Android Performance Samples 🐙",
+          "description": "Google 的 Android 性能示例，包含 Macrobenchmark、Baseline Profiles 和可运行的测试项目。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Samples to show APIs and best practices in Performance on Android",
+            "homepage": "https://d.android.com/topic/performance/overview",
+            "id": 31396355,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-01T01:32:47Z",
+            "open_issues": 27,
+            "owner": "android",
+            "repo": "performance-samples",
+            "stars": 1452,
+            "topics": [
+              "android",
+              "performance",
+              "sample",
+              "samples"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
         {
           "node_type": "item",
           "title": "Perfetto 🌐",
@@ -105,12 +376,37 @@
             "id": 227091502,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T23:22:01Z",
-            "open_issues": 455,
+            "last_commit": "2026-12-03T00:07:35Z",
+            "open_issues": 443,
             "owner": "google",
             "repo": "perfetto",
-            "stars": 6873,
+            "stars": 6886,
             "topics": []
+          },
+          "first_seen": "2026-08-28T17:30:23.898Z"
+        },
+        {
+          "node_type": "item",
+          "title": "AndroidX 🌐",
+          "description": "🐙 按 Jetpack 库查看稳定版、预览版和发布说明，源码可在 AndroidX 仓库查阅。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Development environment for Android Jetpack extension libraries under the androidx namespace. Synchronized with Android Jetpack's primary development branch on AOSP.",
+            "homepage": "https://android.googlesource.com/platform/frameworks/support",
+            "id": 256589781,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-03T04:15:06Z",
+            "open_issues": 63,
+            "owner": "androidx",
+            "repo": "androidx",
+            "stars": 6158,
+            "topics": [
+              "android",
+              "jetpack",
+              "library"
+            ]
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
         },
@@ -126,11 +422,11 @@
             "id": 256589781,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T23:49:57Z",
-            "open_issues": 64,
+            "last_commit": "2026-12-03T04:15:06Z",
+            "open_issues": 63,
             "owner": "androidx",
             "repo": "androidx",
-            "stars": 6156,
+            "stars": 6158,
             "topics": [
               "android",
               "jetpack",
@@ -142,7 +438,7 @@
         {
           "node_type": "item",
           "title": "Android GPU Inspector (AGI) 🌐",
-          "description": "🐙 GPU 性能分析工具，用于追踪渲染管线和着色器性能",
+          "description": "🐙 Android GPU 帧分析工具，支持检查渲染调用和着色器；系统级性能剖析可查阅 Android Performance Analyzer。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -176,28 +472,141 @@
       "title": "🤖 Android 官方资源"
     },
     {
-      "description": "AI 领域精选资源（详见 awesome-ai-field-notes） · 71 个源",
+      "description": "独立博客、掘金、知乎、公众号 · 65 个源",
       "items": [
         {
           "node_type": "item",
-          "title": "卡颂 (kasong2048 / Shaoyin Song) 𝕏",
-          "description": "🐙 🌐 verified，前阿里工程师、《React 设计原理》作者，X 聚焦 AI Native CLI 商业模式 / Skill 经济 / Harness Engineering / Agent 开发培训实战，GitHub @camsong 3.9k 粉 + blog 3.6k star + You-Dont-Need-jQuery 20.2k star + areact + nefe/number-precision 4.1k star",
+          "title": "Android 技术内幕 🌐",
+          "description": "🐙 按 App、Framework、Native 和内核分层组织的 Android 系统知识库，提供源码对照、性能分析案例和网页版目录。",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "✍️Front-end Development Thoughts",
+            "description": null,
             "homepage": null,
-            "id": 40796986,
-            "language": null,
-            "license": null,
-            "last_commit": "2023-02-20T05:06:34Z",
-            "open_issues": 13,
-            "owner": "camsong",
-            "repo": "blog",
-            "stars": 3621,
+            "id": 1194384552,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-02T22:55:26Z",
+            "open_issues": 0,
+            "owner": "Gracker",
+            "repo": "android-internals-wiki",
+            "stars": 600,
             "topics": []
           },
-          "first_seen": "2026-08-28T17:30:23.898Z"
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "胡凯 · Android 官方培训课程中文版 🐙",
+          "description": "胡凯发起的 Android Training 中文协作翻译，可查阅早期 Android 官方培训课程。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Android官方培训课程中文版",
+            "homepage": "http://hukai.me/android-training-course-in-chinese/index.html",
+            "id": 20799673,
+            "language": "JavaScript",
+            "license": "Apache-2.0",
+            "last_commit": "2018-01-11T10:33:39Z",
+            "open_issues": 13,
+            "owner": "kesenhoo",
+            "repo": "android-training-course-in-chinese",
+            "stars": 10580,
+            "topics": []
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        }
+      ],
+      "title": "📱 Android 技术博客"
+    },
+    {
+      "description": "模型、端侧推理、评测与 AI 工程实践 · 71 个源",
+      "items": [
+        {
+          "node_type": "item",
+          "title": "LiteRT 🌐",
+          "description": "🐙 Google 的端侧推理运行时，提供模型转换、硬件加速及 Android 集成文档和源码。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization",
+            "homepage": "https://ai.google.dev/edge/litert/next/overview",
+            "id": 851997597,
+            "language": "C++",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-03T05:16:03Z",
+            "open_issues": 3368,
+            "owner": "google-ai-edge",
+            "repo": "LiteRT",
+            "stars": 3642,
+            "topics": []
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ExecuTorch 🐙",
+          "description": "🌐 PyTorch 端侧推理框架，Android 文档说明如何集成 AAR、加载模型并从 Java 或 Kotlin 执行推理。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "On-device AI across mobile, embedded and edge for PyTorch",
+            "homepage": "https://executorch.ai",
+            "id": 463628495,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-03T05:18:32Z",
+            "open_issues": 1484,
+            "owner": "pytorch",
+            "repo": "executorch",
+            "stars": 5209,
+            "topics": [
+              "deep-learning",
+              "embedded",
+              "gpu",
+              "machine-learning",
+              "mobile",
+              "neural-network",
+              "tensor"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "SolidUI 🐙",
+          "description": "自然语言生成可视化图表的开源项目，可查阅图表生成、前后端交互的早期实现和示例。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "one sentence generates any graph",
+            "homepage": "https://cloudorc.github.io/SolidUI-Website/",
+            "id": 535063290,
+            "language": "TypeScript",
+            "license": "Apache-2.0",
+            "last_commit": "2024-01-27T17:56:40Z",
+            "open_issues": 30,
+            "owner": "CloudOrc",
+            "repo": "SolidUI",
+            "stars": 695,
+            "topics": [
+              "2d",
+              "3d",
+              "3d-data-visualization",
+              "aigc",
+              "analytics",
+              "chatglm",
+              "chatgpt",
+              "llms",
+              "painting",
+              "python",
+              "react",
+              "stable-diffusion",
+              "stable-diffusion-webui",
+              "stable-diffusion-webui-plugin"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
         },
         {
           "node_type": "item",
@@ -215,7 +624,7 @@
             "open_issues": 9,
             "owner": "lintsinghua",
             "repo": "claude-code-book",
-            "stars": 4400,
+            "stars": 4401,
             "topics": [
               "agent",
               "agent-architecture",
@@ -232,8 +641,8 @@
         },
         {
           "node_type": "item",
-          "title": "Awesome AI Field Notes 🌐",
-          "description": "🐙 AI 领域 608 条精选资源，每日更新，覆盖 LLM/Agent/工具链",
+          "title": "Awesome AI Field Notes 🐙",
+          "description": "Gracker 维护的 AI 信息导航，按模型、Agent、开发工具和研究主题整理来源。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -242,7 +651,7 @@
             "id": 1206583125,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T19:15:54Z",
+            "last_commit": "2026-12-03T00:32:56Z",
             "open_issues": 1,
             "owner": "Gracker",
             "repo": "awesome-ai-field-notes",
@@ -263,11 +672,11 @@
             "id": 1129940957,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T00:00:19Z",
-            "open_issues": 360,
+            "last_commit": "2026-12-03T04:52:50Z",
+            "open_issues": 396,
             "owner": "headroomlabs-ai",
             "repo": "headroom",
-            "stars": 81272,
+            "stars": 81408,
             "topics": [
               "agent",
               "ai",
@@ -305,11 +714,11 @@
             "id": 764287615,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T23:31:34Z",
-            "open_issues": 72,
+            "last_commit": "2026-12-02T20:42:30Z",
+            "open_issues": 75,
             "owner": "supermemoryai",
             "repo": "supermemory",
-            "stars": 31924,
+            "stars": 32018,
             "topics": [
               "agent-memory",
               "ai-memory",
@@ -343,7 +752,7 @@
             "open_issues": 8,
             "owner": "revfactory",
             "repo": "harness",
-            "stars": 9422,
+            "stars": 9426,
             "topics": [
               "claude-code",
               "claude-code-plugin",
@@ -365,11 +774,11 @@
             "id": 1024554267,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T00:01:30Z",
-            "open_issues": 54044,
+            "last_commit": "2026-12-03T05:15:47Z",
+            "open_issues": 54083,
             "owner": "NousResearch",
             "repo": "hermes-agent",
-            "stars": 267524,
+            "stars": 267860,
             "topics": [
               "ai",
               "ai-agent",
@@ -404,7 +813,7 @@
             "open_issues": 140,
             "owner": "lfnovo",
             "repo": "open-notebook",
-            "stars": 42398,
+            "stars": 42426,
             "topics": [
               "assistant",
               "learning",
@@ -428,11 +837,11 @@
             "id": 1073224021,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T23:20:44Z",
-            "open_issues": 93,
+            "last_commit": "2026-12-03T04:53:09Z",
+            "open_issues": 95,
             "owner": "EveryInc",
             "repo": "compound-engineering-plugin",
-            "stars": 26295,
+            "stars": 26318,
             "topics": [
               "compound",
               "engineering"
@@ -444,8 +853,246 @@
       "title": "🧠 AI & LLM"
     },
     {
-      "description": "性能分析、调试、开发效率工具 · 25 个源",
+      "description": "通用技术、架构、工程实践 · 46 个源",
       "items": [
+        {
+          "node_type": "item",
+          "title": "菜鸟的成长手册 🐙",
+          "description": "按主题整理的中文学习笔记和示例，包含 Go、Docker、Kubernetes 与软件工程。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "📚 菜鸟成长手册🚀  CS系列 、云原生系列、区块链系列、web3系列🔥、Golang系列💡......",
+            "homepage": "http://go.nsddd.top",
+            "id": 444328164,
+            "language": "HTML",
+            "license": "BSL-1.0",
+            "last_commit": "2026-11-27T18:09:17Z",
+            "open_issues": 0,
+            "owner": "cubxxw",
+            "repo": "awesome-cs-cloudnative-blockchain",
+            "stars": 1375,
+            "topics": [
+              "awesome",
+              "blockchain",
+              "chatgpt",
+              "cloudnative",
+              "docker",
+              "fabric",
+              "git",
+              "go",
+              "k8s",
+              "kubernetes",
+              "linux",
+              "mysql",
+              "sora",
+              "web"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "zuogl448 𝕏",
+          "description": "🐙 多平台发布工具专家，Chrome插件开发者，分享自动化文章发布和跨平台内容处理技术",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "一个将本地markdown在尽可能保持格式的情况下复制到公众号、知乎、飞书、X等平台的浏览器插件",
+            "homepage": null,
+            "id": 1170290343,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-03-10T03:52:28Z",
+            "open_issues": 0,
+            "owner": "zuogl",
+            "repo": "Markdown-Paste-Helper",
+            "stars": 125,
+            "topics": []
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        }
+      ],
+      "title": "💻 优质技术博客"
+    },
+    {
+      "description": "性能分析、调试、开发效率工具 · 33 个源",
+      "items": [
+        {
+          "node_type": "item",
+          "title": "x-crawl 🐙",
+          "description": "🌐 Node.js 网页数据处理库，项目文档展示如何结合 Ollama 或 OpenAI，从网页内容提取所需字段。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Flexible Node.js crawler library",
+            "homepage": "https://coder-hxl.github.io/x-crawl/",
+            "id": 591928801,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-12-01T01:30:20Z",
+            "open_issues": 17,
+            "owner": "coder-hxl",
+            "repo": "x-crawl",
+            "stars": 1886,
+            "topics": [
+              "ai",
+              "ai-crawl",
+              "chromium",
+              "crawl",
+              "crawler",
+              "fingerprint",
+              "flexible",
+              "javascript",
+              "multifunction",
+              "nodejs",
+              "puppeteer",
+              "spider",
+              "typescript"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "SmartPerfetto 🐙",
+          "description": "面向 Perfetto trace 的 AI 辅助分析工具，通过网页或 CLI 查询轨迹、对比记录并生成有证据可查的报告。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "AI-assisted Perfetto analysis with Web UI, CLI, evidence workflows, reports, and portable runtimes.",
+            "homepage": null,
+            "id": 1126546847,
+            "language": "TypeScript",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-03T04:00:32Z",
+            "open_issues": 12,
+            "owner": "Gracker",
+            "repo": "SmartPerfetto",
+            "stars": 789,
+            "topics": [
+              "android-performance",
+              "perfetto",
+              "trace-analysis"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Perfetto Skills 🐙",
+          "description": "供编码助手读取的 Perfetto 分析技能，包含针对 Android、Linux 和 Chromium trace 的查询和分析指引。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Portable Agent Skill for evidence-based Android, Linux, and Chromium Perfetto analysis.",
+            "homepage": null,
+            "id": 1297479393,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-19T03:07:26Z",
+            "open_issues": 0,
+            "owner": "Gracker",
+            "repo": "Perfetto-Skills",
+            "stars": 43,
+            "topics": [
+              "agent-skills",
+              "android-performance",
+              "perfetto"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Perfetto Tools 🐙",
+          "description": "Android trace 采集脚本与测量示例，覆盖 Perfetto 配置、FPS 统计和 Simpleperf 采样。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Reproducible Android Perfetto capture, FPS measurement, and Simpleperf workflows.",
+            "homepage": null,
+            "id": 1272458493,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-10-12T16:12:27Z",
+            "open_issues": 0,
+            "owner": "Gracker",
+            "repo": "perfetto-tools",
+            "stars": 1,
+            "topics": [
+              "android-performance",
+              "perfetto",
+              "performance-tools"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Verdroid 🐙",
+          "description": "用 Kotlin 和 Compose 编写的 Android Agent 客户端，模型请求发往云端提供商，工具在手机上执行，可查阅文件与 MCP 集成源码。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "On-device AI agent for Android, tuned for free OpenRouter/Kilo models with automatic model/key fallback and rate-limit recovery. Tools: web search/fetch over HTTP, bash/Python in Termux (optional headless Chromium + Selenium), Shizuku/rish shell, Accessibility, ebook translation, Documents/Verdroid, Git, crypto market data. No backend.",
+            "homepage": null,
+            "id": 1404020814,
+            "language": "C++",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-09T06:59:33Z",
+            "open_issues": 0,
+            "owner": "chr243",
+            "repo": "Verdroid",
+            "stars": 45,
+            "topics": [
+              "accessibility-service",
+              "ai-agent",
+              "android",
+              "arkstore",
+              "hilt",
+              "jetpack-compose",
+              "kotlin",
+              "llm",
+              "material3",
+              "on-device-ai",
+              "openrouter",
+              "selenium",
+              "shizuku",
+              "termux",
+              "tool-calling"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
+          "title": "MCPX 网页接入 Windows 中文指南 🐙",
+          "description": "第三方维护的 MCPX 接入教程，包含 Windows 配置、示例和排错。仓库注明了已验证步骤和仍待验证的环境。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "用 MCPX 让 Claude / ChatGPT 网页操作 Windows：图文教程、前置条件、SOP 与来源说明。作者与 AI 共同整理。",
+            "homepage": "https://anagnoraxis.com/builds/mcpx-web-local-windows/",
+            "id": 1462961531,
+            "language": "HTML",
+            "license": "MIT",
+            "last_commit": "2026-12-02T10:48:20Z",
+            "open_issues": 0,
+            "owner": "Anagnoraxis",
+            "repo": "mcpx-web-local-guide",
+            "stars": 0,
+            "topics": [
+              "chatgpt",
+              "claude",
+              "mcp",
+              "mcpx",
+              "tutorial",
+              "windows"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
         {
           "node_type": "item",
           "title": "mattpocock/skills 🐙",
@@ -459,10 +1106,10 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-11-30T22:42:24Z",
-            "open_issues": 260,
+            "open_issues": 259,
             "owner": "mattpocock",
             "repo": "skills",
-            "stars": 337157,
+            "stars": 338038,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -479,11 +1126,11 @@
             "id": 1232493406,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T23:31:33Z",
-            "open_issues": 93,
+            "last_commit": "2026-12-03T04:17:04Z",
+            "open_issues": 129,
             "owner": "PrimeIntellect-ai",
             "repo": "prime-agent",
-            "stars": 22979,
+            "stars": 22999,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -504,7 +1151,7 @@
             "open_issues": 183,
             "owner": "agentsmd",
             "repo": "agents.md",
-            "stars": 25799,
+            "stars": 25825,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:23.898Z"
@@ -543,7 +1190,7 @@
             "language": "Kotlin",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T10:07:45Z",
-            "open_issues": 138,
+            "open_issues": 136,
             "owner": "square",
             "repo": "leakcanary",
             "stars": 30018,
@@ -646,7 +1293,7 @@
             "id": 250508412,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-08-13T06:34:48Z",
+            "last_commit": "2026-12-03T00:15:34Z",
             "open_issues": 0,
             "owner": "Gracker",
             "repo": "Android-App-Memory-Analysis",
@@ -667,11 +1314,11 @@
             "id": 292501978,
             "language": "Java",
             "license": "MIT",
-            "last_commit": "2026-10-12T15:02:52Z",
+            "last_commit": "2026-12-03T00:05:39Z",
             "open_issues": 0,
             "owner": "Gracker",
             "repo": "TraceFix",
-            "stars": 125,
+            "stars": 126,
             "topics": [
               "android-performance",
               "bytecode-instrumentation",
@@ -692,7 +1339,7 @@
             "id": 1126217505,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-01-01T12:13:20Z",
+            "last_commit": "2026-12-03T00:09:17Z",
             "open_issues": 0,
             "owner": "Gracker",
             "repo": "Perfetto-AutoPin-For-Chrome",
@@ -759,7 +1406,7 @@
             "open_issues": 84,
             "owner": "smart-test-ti",
             "repo": "SoloX",
-            "stars": 1270,
+            "stars": 1271,
             "topics": [
               "android-performance",
               "battery",
@@ -811,7 +1458,7 @@
             "open_issues": 5,
             "owner": "antarikshc",
             "repo": "perfetto-mcp",
-            "stars": 223,
+            "stars": 224,
             "topics": [
               "android-tracing",
               "mcp",
@@ -889,8 +1536,44 @@
         },
         {
           "node_type": "item",
+          "title": "harmony-next.skills 🐙",
+          "description": "面向 AI 编程助手的 HarmonyOS NEXT 开发者技能包，提供本地 ArkTS/ArkUI/API 参考、DevEco/Emulator/HDC 自动化、UI/UX 审计和 smoke test 模板",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Offline HarmonyOS NEXT developer skill library for AI coding assistants. Covers API 12–26 declarations, ArkTS/ArkUI, NDK, DevEco Studio, emulator automation, debugging, publishing, and reproducible local tooling.",
+            "homepage": "https://github.com/linhay/harmony-next.skills/releases/latest",
+            "id": 1179983747,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2026-11-07T01:49:50Z",
+            "open_issues": 1,
+            "owner": "linhay",
+            "repo": "harmony-next.skills",
+            "stars": 379,
+            "topics": [
+              "ai-coding-assistant",
+              "api-26",
+              "arkts",
+              "automation-testing",
+              "claude-code",
+              "codex",
+              "deveco-studio",
+              "developer-tools",
+              "dsh-plugin",
+              "gemini-cli",
+              "harmonyos",
+              "harmonyos-next",
+              "openharmony",
+              "performance-tuning"
+            ]
+          },
+          "first_seen": "2026-12-03T05:20:00.147Z"
+        },
+        {
+          "node_type": "item",
           "title": "Oh My Android 🐙",
-          "description": "🌐 macOS 原生 Android 模拟器控制面板（免费、MIT）：一键深色模式、字体缩放、RTL、TalkBack、网络限速、GPS 模拟，并提供以 dp 为单位的 Layout Inspector；内置 stdio MCP 服务（18 个工具），让 Claude Code、Cursor 等 AI Agent 看到并操作模拟器",
+          "description": "🌐 macOS 上的 Android 模拟器控制面板，可切换字体缩放、RTL、TalkBack 和网络条件，通过 Layout Inspector 查看布局，并提供 MCP 接口。",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -899,7 +1582,7 @@
             "id": 1385064931,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:56:22Z",
+            "last_commit": "2026-12-02T02:18:33Z",
             "open_issues": 4,
             "owner": "ateymoori",
             "repo": "oh-my-android",
@@ -934,22 +1617,22 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:02:08.710Z",
+    "last_updated": "2026-12-03T05:20:00.147Z",
     "original_repository_info": {
       "archived": false,
-      "description": "这个项目记录了个人订阅的一些科技人的Blog地址,欢迎大家推荐,一起来完善! 欢迎自荐......",
-      "homepage": "http://androidperformance.com/awesome-android-ai-dev-sources/",
+      "description": "面向开发者的 Android、AI 与工程效率信息源目录，收录技术博客、官方文档、开源项目和订阅源。",
+      "homepage": "https://github.com/Gracker/awesome-android-ai-dev-sources#readme",
       "id": 19644242,
       "language": "Python",
       "license": null,
-      "last_commit": "2026-11-09T00:36:09Z",
-      "open_issues": 20,
+      "last_commit": "2026-12-02T15:52:52Z",
+      "open_issues": 0,
       "owner": "Gracker",
       "repo": "awesome-android-ai-dev-sources",
       "stars": 1930,
       "topics": []
     },
-    "original_repository_sha": "b69fdc4e12f9ab1badca372c2fbf5a35c973e6ee",
+    "original_repository_sha": "a628978ef0a49bd073a4f5b5d832e71eb5cfe87e",
     "enhanced_repository": "enhansome/enhansome-android-ai-dev-sources",
     "enhanced_repository_description": null,
     "title": "Awesome Android AI Dev Sources with stars"
